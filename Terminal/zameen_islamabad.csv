@@ -1,0 +1,401 @@
+price_pkr,area_value,area_unit,bedrooms,bathrooms,location,property_type,city,built_in_year,parking_spaces,servant_quarters,store_rooms,kitchens,drawing_rooms
+25412000.0,12,marla,3,3,Gulberg Greens,House,Islamabad,2004,0,2,2,1,2
+23502000.0,5,marla,3,1,DHA Phase 2,House,Islamabad,2019,0,2,0,2,0
+40126000.0,14,marla,2,2,Bahria Town Phase 1,Upper Portion,Islamabad,2022,3,1,1,1,0
+12542000.0,5,marla,2,1,Bani Gala,House,Islamabad,2011,2,0,2,2,2
+30176000.0,8,marla,6,5,F-11,Penthouse,Islamabad,2020,2,2,0,1,0
+15760000.0,8,marla,2,2,Gulberg Residencia,House,Islamabad,2003,3,1,1,2,0
+44648000.0,10,marla,7,5,E-7,House,Islamabad,2020,0,2,2,1,2
+19938000.0,10,marla,4,2,PWT Colony,House,Islamabad,2022,1,2,1,1,0
+16436000.0,8,marla,4,4,Sector B-17,House,Islamabad,2006,2,0,2,2,1
+19569000.0,10,marla,4,4,Korang Town,Farm House,Islamabad,2007,2,2,2,2,2
+8349000.0,2,marla,3,1,DHA Phase 1,House,Islamabad,2015,0,0,0,1,2
+26878000.0,8,marla,2,1,G-10,Flat,Islamabad,2012,3,2,1,1,2
+35338000.0,20,marla,4,2,PWT Colony,House,Islamabad,2010,0,1,1,1,1
+96326000.0,20,marla,4,2,F-7,Penthouse,Islamabad,2024,1,2,0,2,2
+12147000.0,5,marla,3,1,Bahria Town Phase 4,Upper Portion,Islamabad,2024,0,2,1,2,0
+67452000.0,20,marla,4,4,F-11,Penthouse,Islamabad,2001,1,2,0,1,2
+9016000.0,2,marla,6,6,Bahria Town Phase 2,Flat,Islamabad,2004,3,2,0,2,2
+9392000.0,2,marla,6,4,Naval Anchorage,Upper Portion,Islamabad,2022,1,2,1,2,2
+43056000.0,20,marla,5,5,Gulberg Greens,House,Islamabad,2007,1,0,1,1,2
+14412000.0,7,marla,2,1,Bahria Town Phase 7,House,Islamabad,2020,0,0,0,1,1
+33344000.0,8,marla,5,5,F-10,Upper Portion,Islamabad,2017,1,2,2,2,0
+19113000.0,8,marla,2,2,Margalla Hills,House,Islamabad,2021,3,1,1,2,1
+28210000.0,10,marla,7,7,Naval Anchorage,Flat,Islamabad,2001,3,2,1,1,0
+24108000.0,8,marla,5,5,G-11,House,Islamabad,2008,3,0,0,2,2
+8787000.0,2,marla,2,2,F-11,House,Islamabad,2024,1,0,1,2,1
+58902000.0,20,marla,3,2,G-11,Flat,Islamabad,2000,3,1,1,2,1
+7493000.0,2,marla,6,4,CBR Town,Penthouse,Islamabad,2022,3,0,0,2,0
+50087000.0,10,marla,7,6,F-8,Upper Portion,Islamabad,2001,0,2,1,1,0
+20639000.0,7,marla,6,6,Bahria Town Phase 4,House,Islamabad,2021,1,1,0,1,2
+11659000.0,5,marla,7,5,PWD Colony,House,Islamabad,2018,2,1,0,2,0
+28316000.0,10,marla,4,3,I-8,House,Islamabad,2010,0,0,1,1,0
+15751000.0,7,marla,4,4,Bahria Town Phase 7,House,Islamabad,2007,2,1,0,2,2
+7247000.0,2,marla,7,5,CBR Town,House,Islamabad,2000,2,2,0,1,1
+49744000.0,12,marla,3,2,F-11,Farm House,Islamabad,2009,1,2,1,1,2
+26229000.0,10,marla,4,4,Gulberg Greens,Flat,Islamabad,2002,3,1,0,1,1
+7413000.0,2,marla,3,1,Bani Gala,House,Islamabad,2014,3,2,0,1,0
+8604000.0,5,marla,2,1,Korang Town,Lower Portion,Islamabad,2018,1,1,0,1,1
+50032000.0,12,marla,2,1,E-7,Farm House,Islamabad,2006,1,2,0,2,2
+8241000.0,2,marla,7,7,Korang Town,Farm House,Islamabad,2007,1,0,1,1,0
+21400000.0,12,marla,5,3,PWT Colony,Penthouse,Islamabad,2023,1,1,0,1,1
+23805000.0,10,marla,3,2,Naval Anchorage,House,Islamabad,2011,2,0,0,1,2
+23211000.0,8,marla,2,1,G-11,House,Islamabad,2011,3,2,2,2,0
+25077000.0,7,marla,6,5,F-11,Farm House,Islamabad,2001,0,2,1,2,2
+30467000.0,10,marla,6,6,Margalla Hills,House,Islamabad,2012,1,1,0,2,0
+25596000.0,10,marla,7,5,Bahria Town Phase 4,Penthouse,Islamabad,2023,1,1,1,1,2
+11943000.0,8,marla,2,1,Rawat,House,Islamabad,2009,2,2,1,2,1
+11571000.0,5,marla,5,3,CBR Town,House,Islamabad,2012,1,2,2,2,1
+18853000.0,8,marla,3,2,Bahria Town Phase 7,Flat,Islamabad,2018,2,1,1,2,2
+37165000.0,12,marla,7,7,G-11,Upper Portion,Islamabad,2021,0,1,2,2,0
+12770000.0,7,marla,4,4,Sector B-17,Penthouse,Islamabad,2006,1,0,0,1,1
+13268000.0,5,marla,5,3,PWD Colony,Flat,Islamabad,2018,1,2,2,2,1
+45749000.0,10,marla,2,2,DHA Phase 1,House,Islamabad,2024,3,0,0,2,0
+36145000.0,14,marla,5,5,Bahria Town Phase 7,House,Islamabad,2014,2,1,2,2,2
+37296000.0,12,marla,5,4,Bahria Town Phase 1,Farm House,Islamabad,2008,1,2,1,2,2
+15294000.0,5,marla,4,4,G-13,House,Islamabad,2008,2,1,2,1,0
+37386000.0,10,marla,7,7,G-9,House,Islamabad,2002,3,1,1,2,1
+36238000.0,8,marla,6,4,F-8,House,Islamabad,2000,3,1,0,2,1
+42377000.0,20,marla,5,3,Bani Gala,House,Islamabad,2023,1,1,0,2,1
+20974000.0,8,marla,7,6,Bahria Town Phase 2,House,Islamabad,2023,1,1,0,1,1
+10321000.0,3,marla,7,6,Bahria Town Phase 8,Upper Portion,Islamabad,2004,3,0,0,2,1
+18395000.0,8,marla,5,4,I-14,House,Islamabad,2024,3,1,0,2,0
+5684000.0,2,marla,4,4,PWT Colony,Upper Portion,Islamabad,2020,0,2,0,1,0
+30816000.0,10,marla,3,3,G-11,Flat,Islamabad,2015,0,2,0,2,2
+15895000.0,5,marla,6,4,I-8,Flat,Islamabad,2022,0,0,1,1,2
+51217000.0,10,marla,5,4,F-7,Penthouse,Islamabad,2022,1,0,2,1,0
+39180000.0,20,marla,6,6,CBR Town,Flat,Islamabad,2018,0,1,2,2,2
+42330000.0,10,marla,2,1,E-7,House,Islamabad,2015,0,1,1,2,2
+42781000.0,12,marla,7,6,G-9,House,Islamabad,2019,3,1,1,2,1
+5297000.0,1,marla,4,3,Naval Anchorage,House,Islamabad,2007,3,2,2,2,1
+49965000.0,8,marla,5,5,F-7,House,Islamabad,2011,2,1,1,2,2
+40605000.0,7,marla,3,1,F-7,Upper Portion,Islamabad,2013,3,2,0,2,2
+20767000.0,12,marla,2,1,CBR Town,House,Islamabad,2007,3,2,0,2,2
+19850000.0,10,marla,4,3,Bahria Town Phase 8,House,Islamabad,2023,2,1,2,2,1
+13727000.0,5,marla,3,2,I-10,House,Islamabad,2003,1,0,0,2,1
+23212000.0,12,marla,6,5,PWT Colony,Upper Portion,Islamabad,2003,1,1,0,2,0
+26749000.0,10,marla,4,4,I-10,House,Islamabad,2001,2,2,0,2,0
+24290000.0,8,marla,5,4,Naval Anchorage,House,Islamabad,2010,1,0,1,2,0
+17724000.0,10,marla,6,4,Sector B-17,House,Islamabad,2021,0,0,0,2,0
+31094000.0,12,marla,6,4,G-13,House,Islamabad,2019,1,2,1,2,1
+6507000.0,2,marla,4,2,I-10,Flat,Islamabad,2019,0,2,2,1,0
+23778000.0,10,marla,3,3,Gulberg Greens,House,Islamabad,2005,0,0,0,2,1
+17131000.0,8,marla,3,2,CBR Town,Upper Portion,Islamabad,2022,2,2,1,1,2
+31357000.0,12,marla,7,5,G-13,Penthouse,Islamabad,2021,1,1,0,1,2
+36874000.0,14,marla,2,2,G-9,Farm House,Islamabad,2005,2,2,2,2,1
+30853000.0,8,marla,5,4,F-11,House,Islamabad,2016,3,1,0,1,1
+11777000.0,7,marla,2,2,PWT Colony,House,Islamabad,2021,0,2,1,1,0
+23876000.0,8,marla,4,4,Bahria Town Phase 2,Upper Portion,Islamabad,2018,3,2,1,1,1
+40032000.0,8,marla,2,2,E-7,House,Islamabad,2010,3,2,1,2,2
+48681000.0,10,marla,5,5,DHA Phase 1,Flat,Islamabad,2010,2,1,0,2,2
+19925000.0,10,marla,6,5,Sector B-17,Penthouse,Islamabad,2013,0,0,2,2,2
+16646000.0,8,marla,2,2,Bani Gala,House,Islamabad,2008,1,1,1,2,0
+55435000.0,10,marla,3,1,F-7,Penthouse,Islamabad,2005,2,2,0,2,0
+53923000.0,20,marla,5,5,G-13,Penthouse,Islamabad,2020,1,1,2,2,2
+28162000.0,14,marla,5,5,CBR Town,House,Islamabad,2014,1,1,0,1,0
+56475000.0,20,marla,4,2,I-8,Flat,Islamabad,2008,0,1,2,2,2
+22023000.0,10,marla,3,2,Bahria Town Phase 8,Penthouse,Islamabad,2017,3,1,1,2,1
+14345000.0,7,marla,7,7,Rawat,House,Islamabad,2018,3,0,1,1,1
+33362000.0,20,marla,5,4,PWT Colony,House,Islamabad,2021,1,1,0,1,2
+12288000.0,5,marla,5,5,Bahria Town Phase 8,House,Islamabad,2016,3,0,2,1,1
+14601000.0,5,marla,5,4,Naval Anchorage,Lower Portion,Islamabad,2010,3,2,0,2,2
+7194000.0,1,marla,7,5,Naval Anchorage,Upper Portion,Islamabad,2024,3,2,0,1,0
+18965000.0,8,marla,3,1,Gulberg Greens,Lower Portion,Islamabad,2002,3,0,2,1,1
+53242000.0,20,marla,2,1,G-10,Lower Portion,Islamabad,2001,2,1,1,2,0
+25235000.0,10,marla,3,3,G-13,Upper Portion,Islamabad,2005,0,2,1,1,1
+15289000.0,7,marla,7,6,Rawat,Upper Portion,Islamabad,2014,2,2,0,2,1
+12046000.0,5,marla,4,2,Gulberg Residencia,Upper Portion,Islamabad,2009,3,2,1,2,1
+53321000.0,20,marla,2,2,G-11,Penthouse,Islamabad,2012,2,2,1,2,0
+18407000.0,8,marla,6,4,Sector B-17,Lower Portion,Islamabad,2024,0,2,2,2,1
+22905000.0,10,marla,4,4,Bani Gala,Flat,Islamabad,2020,1,2,1,1,2
+34030000.0,10,marla,4,3,F-11,Farm House,Islamabad,2001,2,2,0,1,1
+13957000.0,7,marla,3,1,I-14,Flat,Islamabad,2011,2,0,1,2,1
+22771000.0,14,marla,5,5,PWT Colony,Farm House,Islamabad,2004,1,2,2,2,2
+43770000.0,8,marla,4,2,E-7,House,Islamabad,2003,3,1,2,2,2
+6312000.0,1,marla,2,1,DHA Phase 1,Flat,Islamabad,2007,3,0,2,2,2
+27736000.0,10,marla,5,3,G-13,Lower Portion,Islamabad,2009,3,0,0,1,0
+14662000.0,5,marla,3,1,I-10,Penthouse,Islamabad,2004,3,1,1,2,2
+38854000.0,20,marla,7,7,PWT Colony,Flat,Islamabad,2015,3,1,0,2,0
+19787000.0,7,marla,4,4,Bahria Town Phase 1,House,Islamabad,2021,2,2,2,2,0
+13578000.0,2,marla,5,5,DHA Phase 1,House,Islamabad,2021,1,2,2,1,0
+8917000.0,2,marla,6,6,Margalla Hills,House,Islamabad,2002,1,2,0,1,1
+47194000.0,20,marla,2,1,Bani Gala,House,Islamabad,2004,1,2,1,1,0
+14157000.0,5,marla,4,4,Gulberg Residencia,Flat,Islamabad,2018,2,0,0,2,0
+32616000.0,10,marla,7,7,G-9,Flat,Islamabad,2015,3,1,2,1,1
+24723000.0,10,marla,7,5,Bahria Town Phase 4,House,Islamabad,2016,2,1,2,1,0
+19199000.0,8,marla,2,1,Bahria Town Phase 2,Flat,Islamabad,2022,3,0,0,2,2
+27393000.0,8,marla,7,5,G-9,House,Islamabad,2017,2,1,2,2,1
+17844000.0,5,marla,7,7,Bahria Town Phase 4,Upper Portion,Islamabad,2020,1,1,1,1,1
+22219000.0,8,marla,7,7,I-14,Flat,Islamabad,2010,3,1,2,2,1
+26313000.0,10,marla,2,2,G-9,Lower Portion,Islamabad,2002,3,0,2,2,0
+6239000.0,1,marla,6,5,Bahria Town Phase 7,House,Islamabad,2021,0,1,1,2,2
+47568000.0,10,marla,4,4,F-8,Penthouse,Islamabad,2018,1,0,2,2,0
+34978000.0,14,marla,4,4,Naval Anchorage,House,Islamabad,2024,2,2,0,2,2
+23125000.0,10,marla,7,5,Bani Gala,Flat,Islamabad,2000,2,0,0,2,2
+17904000.0,8,marla,2,2,Bani Gala,House,Islamabad,2004,3,0,0,1,0
+17642000.0,8,marla,5,4,PWT Colony,Upper Portion,Islamabad,2005,2,1,2,2,2
+8927000.0,5,marla,3,1,PWD Colony,House,Islamabad,2001,0,1,1,2,1
+17872000.0,8,marla,6,6,PWD Colony,House,Islamabad,2011,3,0,1,2,2
+18312000.0,7,marla,6,6,Gulberg Residencia,House,Islamabad,2000,1,1,0,1,1
+11090000.0,3,marla,7,6,I-10,House,Islamabad,2005,1,1,2,1,2
+33210000.0,14,marla,2,1,Bahria Town Phase 7,Flat,Islamabad,2023,0,1,0,2,0
+26255000.0,8,marla,5,3,Naval Anchorage,House,Islamabad,2020,3,1,0,2,0
+4406000.0,1,marla,5,3,I-14,House,Islamabad,2011,0,1,0,1,1
+12041000.0,5,marla,4,2,Bahria Town Phase 8,House,Islamabad,2010,1,1,0,1,2
+21915000.0,10,marla,4,3,Gulberg Greens,House,Islamabad,2023,1,0,0,1,1
+17726000.0,5,marla,7,7,G-11,House,Islamabad,2005,3,1,2,2,2
+14749000.0,10,marla,6,5,Rawat,Farm House,Islamabad,2020,2,0,1,1,1
+35371000.0,12,marla,6,6,Bahria Town Phase 1,Lower Portion,Islamabad,2011,0,1,1,2,0
+42449000.0,8,marla,7,7,F-8,House,Islamabad,2019,3,1,2,1,1
+12981000.0,10,marla,4,2,Rawat,Flat,Islamabad,2015,1,0,1,1,1
+18658000.0,10,marla,2,2,CBR Town,House,Islamabad,2022,3,1,2,1,1
+43251000.0,8,marla,4,2,E-7,Farm House,Islamabad,2019,0,2,2,2,0
+19807000.0,10,marla,4,3,I-14,House,Islamabad,2023,1,1,0,1,1
+23584000.0,10,marla,5,5,I-10,Penthouse,Islamabad,2019,0,1,2,2,2
+16529000.0,5,marla,7,5,Margalla Hills,House,Islamabad,2021,0,2,2,2,2
+44087000.0,8,marla,3,2,E-7,House,Islamabad,2024,3,0,0,1,0
+43535000.0,12,marla,6,4,F-10,House,Islamabad,2023,0,2,1,1,2
+34733000.0,7,marla,7,5,DHA Phase 1,House,Islamabad,2005,3,0,1,2,2
+15847000.0,8,marla,4,2,PWT Colony,House,Islamabad,2014,1,2,0,2,1
+15681000.0,8,marla,6,5,Korang Town,Flat,Islamabad,2014,2,1,2,2,0
+21312000.0,10,marla,4,4,Sector B-17,House,Islamabad,2020,3,1,2,1,2
+13776000.0,5,marla,2,2,Naval Anchorage,Upper Portion,Islamabad,2008,3,2,0,2,0
+15478000.0,10,marla,4,4,Rawat,House,Islamabad,2013,0,1,2,2,0
+34653000.0,8,marla,2,1,DHA Phase 1,Penthouse,Islamabad,2003,2,0,0,1,1
+14912000.0,10,marla,3,1,Rawat,Flat,Islamabad,2015,3,2,0,1,0
+16046000.0,5,marla,7,5,I-8,House,Islamabad,2016,3,0,1,1,1
+34770000.0,8,marla,6,5,F-11,House,Islamabad,2002,0,1,2,1,2
+28016000.0,12,marla,4,3,Bahria Town Phase 4,Upper Portion,Islamabad,2000,2,0,2,2,0
+20250000.0,10,marla,4,4,Gulberg Residencia,Lower Portion,Islamabad,2016,0,1,1,1,2
+26130000.0,7,marla,2,1,DHA Phase 1,Penthouse,Islamabad,2002,2,0,2,1,2
+10522000.0,5,marla,4,2,PWT Colony,Flat,Islamabad,2010,1,2,1,2,2
+17796000.0,5,marla,5,5,G-10,Flat,Islamabad,2009,1,0,0,1,1
+11867000.0,8,marla,6,5,Rawat,House,Islamabad,2008,0,2,0,2,1
+51488000.0,20,marla,4,3,Naval Anchorage,Flat,Islamabad,2003,2,1,1,2,1
+20524000.0,10,marla,5,4,I-14,Penthouse,Islamabad,2016,2,0,2,2,0
+59596000.0,14,marla,6,5,DHA Phase 2,Upper Portion,Islamabad,2010,0,0,1,2,1
+23513000.0,8,marla,7,6,Bahria Town Phase 1,Upper Portion,Islamabad,2011,3,0,2,2,2
+10766000.0,2,marla,2,2,DHA Phase 2,House,Islamabad,2021,3,1,2,1,0
+30495000.0,10,marla,5,5,G-9,Flat,Islamabad,2004,0,0,2,2,1
+16011000.0,3,marla,3,1,DHA Phase 1,Penthouse,Islamabad,2014,2,1,1,1,2
+24533000.0,8,marla,7,6,G-9,Upper Portion,Islamabad,2007,0,0,2,1,1
+24837000.0,10,marla,4,3,Bahria Town Phase 4,House,Islamabad,2022,3,0,2,2,2
+9914000.0,7,marla,3,3,Rawat,Penthouse,Islamabad,2014,1,2,1,1,2
+32985000.0,10,marla,7,7,Naval Anchorage,Penthouse,Islamabad,2017,2,1,0,1,1
+7291000.0,2,marla,3,3,Bahria Town Phase 4,House,Islamabad,2015,0,1,2,2,1
+13117000.0,5,marla,2,2,Margalla Hills,Penthouse,Islamabad,2009,3,2,2,2,2
+57238000.0,14,marla,2,2,DHA Phase 2,Flat,Islamabad,2010,0,1,1,2,0
+21686000.0,10,marla,6,6,Korang Town,Flat,Islamabad,2024,1,1,2,1,0
+14228000.0,5,marla,4,2,Bahria Town Phase 4,House,Islamabad,2007,2,2,1,1,1
+28241000.0,10,marla,3,1,G-11,Lower Portion,Islamabad,2009,0,2,2,1,2
+21762000.0,10,marla,7,5,Bahria Town Phase 8,House,Islamabad,2010,0,0,0,1,2
+22786000.0,10,marla,6,5,Bani Gala,Upper Portion,Islamabad,2019,0,1,2,2,2
+40245000.0,14,marla,7,6,I-10,House,Islamabad,2009,3,0,2,1,0
+30972000.0,10,marla,4,2,Bahria Town Phase 1,House,Islamabad,2004,2,2,1,2,1
+31014000.0,10,marla,2,1,G-9,Flat,Islamabad,2007,3,0,1,2,0
+24756000.0,8,marla,5,3,G-9,House,Islamabad,2013,1,0,1,2,0
+7718000.0,2,marla,5,4,Bani Gala,House,Islamabad,2009,3,0,0,2,2
+21973000.0,7,marla,4,4,Bahria Town Phase 1,Penthouse,Islamabad,2001,2,1,2,2,1
+14161000.0,5,marla,3,2,Bahria Town Phase 7,House,Islamabad,2023,2,1,1,1,1
+40139000.0,7,marla,6,5,F-8,Upper Portion,Islamabad,2002,3,2,1,2,2
+12246000.0,5,marla,2,1,Gulberg Residencia,Upper Portion,Islamabad,2011,2,2,1,1,0
+18583000.0,10,marla,2,2,PWD Colony,Upper Portion,Islamabad,2004,2,1,2,2,0
+11571000.0,5,marla,6,5,PWD Colony,Farm House,Islamabad,2005,3,2,2,2,2
+19980000.0,10,marla,5,3,I-14,Upper Portion,Islamabad,2018,2,1,0,2,1
+19978000.0,8,marla,4,2,Gulberg Residencia,House,Islamabad,2022,0,2,1,2,2
+26056000.0,10,marla,3,1,Margalla Hills,Penthouse,Islamabad,2001,3,0,2,2,0
+8303000.0,3,marla,7,7,Sector B-17,Lower Portion,Islamabad,2006,0,1,1,2,0
+31424000.0,8,marla,6,5,DHA Phase 2,Lower Portion,Islamabad,2023,0,2,0,1,2
+23187000.0,10,marla,5,4,I-14,Penthouse,Islamabad,2005,3,2,1,2,2
+23311000.0,10,marla,7,6,Bani Gala,Flat,Islamabad,2019,3,0,0,2,2
+7135000.0,2,marla,4,3,I-10,House,Islamabad,2022,1,2,2,2,1
+7210000.0,1,marla,7,6,Bahria Town Phase 2,House,Islamabad,2009,0,2,2,2,1
+22586000.0,12,marla,3,2,Sector B-17,House,Islamabad,2001,2,2,0,2,1
+22900000.0,10,marla,3,1,Gulberg Greens,House,Islamabad,2008,2,0,0,1,0
+46409000.0,10,marla,7,7,F-8,Lower Portion,Islamabad,2001,0,1,1,2,0
+11525000.0,3,marla,6,6,Gulberg Residencia,Flat,Islamabad,2013,3,1,2,1,1
+10189000.0,5,marla,2,1,I-14,House,Islamabad,2018,1,2,2,1,0
+27231000.0,7,marla,2,1,DHA Phase 2,Farm House,Islamabad,2015,1,2,1,1,0
+15467000.0,5,marla,4,3,I-10,Upper Portion,Islamabad,2014,3,0,2,2,1
+27565000.0,8,marla,7,6,G-11,Flat,Islamabad,2020,2,2,0,1,2
+23337000.0,10,marla,3,3,I-14,Flat,Islamabad,2019,3,1,2,2,0
+31403000.0,7,marla,3,2,DHA Phase 1,Lower Portion,Islamabad,2010,1,0,1,2,0
+5365000.0,1,marla,4,2,Bahria Town Phase 1,Flat,Islamabad,2023,0,1,2,2,2
+13421000.0,5,marla,4,4,G-13,House,Islamabad,2012,2,2,0,2,1
+5610000.0,1,marla,5,5,PWD Colony,House,Islamabad,2014,2,1,2,2,2
+17271000.0,7,marla,3,1,Margalla Hills,Lower Portion,Islamabad,2024,0,2,1,2,0
+9114000.0,5,marla,6,4,Rawat,Upper Portion,Islamabad,2006,1,0,1,2,0
+22716000.0,10,marla,2,1,Gulberg Residencia,House,Islamabad,2014,0,1,0,2,1
+21343000.0,10,marla,4,2,Bahria Town Phase 8,House,Islamabad,2000,3,1,0,1,2
+31868000.0,8,marla,2,1,F-10,House,Islamabad,2001,0,1,0,2,1
+39070000.0,12,marla,7,5,G-10,Flat,Islamabad,2013,2,1,1,2,1
+43118000.0,10,marla,6,6,F-10,Lower Portion,Islamabad,2020,2,0,0,2,2
+22185000.0,7,marla,2,2,G-9,Flat,Islamabad,2009,3,2,2,2,2
+31847000.0,7,marla,4,4,DHA Phase 1,Flat,Islamabad,2008,1,2,0,1,2
+4899000.0,1,marla,2,2,DHA Phase 2,Upper Portion,Islamabad,2006,0,0,2,1,1
+31702000.0,20,marla,3,1,PWD Colony,Lower Portion,Islamabad,2001,3,1,0,1,0
+29024000.0,8,marla,7,5,G-9,Upper Portion,Islamabad,2010,2,0,1,1,2
+18507000.0,8,marla,2,1,Bahria Town Phase 4,House,Islamabad,2018,1,2,2,2,2
+20864000.0,8,marla,7,5,Bahria Town Phase 2,House,Islamabad,2012,2,2,1,2,0
+31739000.0,12,marla,5,5,I-10,House,Islamabad,2007,2,2,0,2,0
+18790000.0,8,marla,6,6,Bahria Town Phase 7,House,Islamabad,2012,1,1,0,2,2
+56867000.0,14,marla,2,1,F-10,Penthouse,Islamabad,2023,1,0,1,2,2
+38488000.0,20,marla,3,1,PWD Colony,Upper Portion,Islamabad,2023,1,1,0,2,1
+8015000.0,1,marla,7,7,Rawat,House,Islamabad,2023,3,0,2,1,1
+12447000.0,8,marla,4,3,Rawat,House,Islamabad,2014,2,1,1,2,2
+11404000.0,5,marla,7,6,Korang Town,House,Islamabad,2024,2,0,1,2,1
+38317000.0,7,marla,3,3,F-8,Upper Portion,Islamabad,2008,3,1,0,1,1
+35718000.0,14,marla,5,3,G-13,House,Islamabad,2020,2,1,1,2,1
+27367000.0,8,marla,3,1,G-10,Flat,Islamabad,2017,3,0,2,1,2
+31146000.0,5,marla,7,7,F-8,Flat,Islamabad,2024,0,1,0,1,0
+17419000.0,7,marla,5,4,CBR Town,House,Islamabad,2001,3,2,1,1,0
+9680000.0,3,marla,6,4,Bahria Town Phase 7,Upper Portion,Islamabad,2008,2,0,2,2,0
+37049000.0,10,marla,3,3,F-11,Farm House,Islamabad,2019,2,1,1,2,0
+51860000.0,10,marla,3,1,E-7,Penthouse,Islamabad,2007,2,2,0,1,0
+39343000.0,10,marla,2,1,DHA Phase 1,House,Islamabad,2000,1,0,1,2,2
+5184000.0,2,marla,2,1,Margalla Hills,House,Islamabad,2001,1,0,2,2,1
+48492000.0,10,marla,4,2,F-8,Penthouse,Islamabad,2018,0,0,1,1,0
+33983000.0,14,marla,5,5,Bahria Town Phase 8,House,Islamabad,2009,1,2,0,2,2
+18397000.0,8,marla,7,7,Korang Town,Upper Portion,Islamabad,2022,0,2,2,2,0
+53930000.0,14,marla,4,2,F-11,House,Islamabad,2024,3,1,0,2,1
+24288000.0,10,marla,5,4,Bahria Town Phase 2,House,Islamabad,2005,3,0,2,2,0
+16202000.0,7,marla,5,3,CBR Town,House,Islamabad,2020,1,2,1,2,1
+8417000.0,1,marla,5,4,F-11,House,Islamabad,2024,2,0,0,1,0
+37692000.0,10,marla,5,5,DHA Phase 2,House,Islamabad,2000,0,1,2,1,2
+34472000.0,20,marla,2,1,PWD Colony,Flat,Islamabad,2013,3,0,2,1,2
+21941000.0,8,marla,3,2,Bahria Town Phase 4,House,Islamabad,2009,2,1,0,1,0
+34237000.0,8,marla,2,1,DHA Phase 2,House,Islamabad,2008,1,2,2,2,2
+12140000.0,5,marla,4,4,PWD Colony,House,Islamabad,2012,2,2,1,2,1
+31933000.0,14,marla,7,5,I-14,House,Islamabad,2004,2,1,2,1,1
+17688000.0,8,marla,4,3,I-14,House,Islamabad,2023,3,2,0,2,1
+20523000.0,8,marla,2,1,I-8,Flat,Islamabad,2006,1,2,2,1,2
+22398000.0,7,marla,4,2,Bahria Town Phase 1,Penthouse,Islamabad,2002,3,2,1,1,2
+29109000.0,10,marla,7,6,I-10,House,Islamabad,2012,0,1,2,2,2
+9772000.0,1,marla,7,6,DHA Phase 1,Upper Portion,Islamabad,2017,0,1,2,1,0
+25757000.0,10,marla,3,1,Bani Gala,House,Islamabad,2019,0,2,2,2,1
+10140000.0,3,marla,4,4,Margalla Hills,House,Islamabad,2016,1,1,1,2,1
+23421000.0,10,marla,3,2,Bani Gala,Lower Portion,Islamabad,2000,3,0,1,2,0
+49245000.0,12,marla,4,3,F-11,Flat,Islamabad,2010,3,0,2,2,1
+32561000.0,12,marla,5,4,Bahria Town Phase 2,House,Islamabad,2002,2,0,2,1,0
+14652000.0,5,marla,3,1,Naval Anchorage,House,Islamabad,2007,1,2,0,2,2
+32531000.0,7,marla,5,3,DHA Phase 2,Penthouse,Islamabad,2005,1,2,2,2,1
+115441000.0,20,marla,5,3,F-7,Flat,Islamabad,2013,3,0,2,1,0
+34960000.0,14,marla,2,1,I-8,Flat,Islamabad,2003,1,1,1,1,1
+73011000.0,20,marla,6,4,F-11,House,Islamabad,2010,3,2,1,1,1
+44634000.0,10,marla,7,5,E-7,Flat,Islamabad,2009,0,2,0,2,0
+22678000.0,7,marla,7,7,G-13,House,Islamabad,2016,3,1,2,1,2
+39380000.0,10,marla,6,4,DHA Phase 1,House,Islamabad,2020,1,2,0,2,1
+43206000.0,14,marla,6,6,G-9,House,Islamabad,2011,0,1,0,1,1
+25956000.0,10,marla,7,6,Bahria Town Phase 7,Upper Portion,Islamabad,2013,3,1,0,1,2
+34734000.0,7,marla,2,1,F-7,Flat,Islamabad,2007,2,0,1,2,2
+15701000.0,5,marla,6,5,Bahria Town Phase 4,House,Islamabad,2017,0,2,1,1,1
+33173000.0,10,marla,3,2,F-11,Flat,Islamabad,2001,3,1,1,1,1
+28444000.0,12,marla,3,3,Naval Anchorage,Penthouse,Islamabad,2023,2,2,2,2,0
+15446000.0,7,marla,3,3,PWD Colony,House,Islamabad,2018,2,2,1,1,1
+20077000.0,10,marla,6,4,CBR Town,House,Islamabad,2003,1,1,0,2,2
+14590000.0,5,marla,3,1,G-9,Lower Portion,Islamabad,2010,1,2,1,2,0
+22337000.0,10,marla,5,4,Bahria Town Phase 8,Lower Portion,Islamabad,2002,0,1,2,2,2
+16657000.0,10,marla,5,4,Rawat,Farm House,Islamabad,2018,0,2,0,2,2
+39747000.0,20,marla,6,5,Gulberg Residencia,Lower Portion,Islamabad,2006,3,0,1,2,1
+19099000.0,10,marla,3,1,Sector B-17,House,Islamabad,2015,2,2,0,1,0
+19938000.0,10,marla,2,2,Gulberg Greens,Flat,Islamabad,2014,3,0,1,1,2
+12499000.0,10,marla,3,2,Rawat,House,Islamabad,2002,2,1,0,2,2
+13053000.0,5,marla,7,6,Korang Town,Lower Portion,Islamabad,2023,1,1,2,1,2
+37853000.0,10,marla,3,1,F-11,House,Islamabad,2007,3,0,0,2,0
+13950000.0,5,marla,2,2,Naval Anchorage,House,Islamabad,2012,0,2,0,1,1
+26303000.0,5,marla,3,1,E-7,Farm House,Islamabad,2021,1,0,2,1,2
+20770000.0,8,marla,3,1,Gulberg Greens,House,Islamabad,2023,1,1,2,2,0
+20102000.0,5,marla,2,1,F-10,Farm House,Islamabad,2023,3,1,1,2,0
+15472000.0,5,marla,6,4,G-13,House,Islamabad,2019,2,2,0,2,0
+20300000.0,7,marla,5,4,Bahria Town Phase 4,Upper Portion,Islamabad,2020,0,0,1,2,0
+26146000.0,10,marla,6,6,G-13,House,Islamabad,2011,2,0,1,2,1
+25171000.0,12,marla,2,2,Bahria Town Phase 7,Lower Portion,Islamabad,2018,0,0,1,1,0
+17585000.0,12,marla,6,5,Rawat,House,Islamabad,2020,3,1,2,2,0
+20081000.0,10,marla,4,4,Gulberg Greens,Upper Portion,Islamabad,2009,0,2,0,1,2
+25691000.0,10,marla,7,5,I-14,House,Islamabad,2020,0,1,2,2,2
+22331000.0,7,marla,5,5,Naval Anchorage,House,Islamabad,2014,0,1,2,1,0
+66002000.0,12,marla,3,2,F-7,Lower Portion,Islamabad,2011,2,0,1,1,2
+27055000.0,12,marla,2,2,Bani Gala,Farm House,Islamabad,2010,3,1,2,1,1
+19204000.0,10,marla,5,4,CBR Town,Penthouse,Islamabad,2016,2,0,1,1,1
+16084000.0,5,marla,6,4,G-10,House,Islamabad,2023,0,0,2,1,0
+18939000.0,7,marla,5,4,Naval Anchorage,Flat,Islamabad,2012,1,0,0,2,0
+39623000.0,20,marla,4,3,I-14,House,Islamabad,2002,2,0,2,1,0
+9219000.0,2,marla,5,5,G-13,Flat,Islamabad,2014,2,1,1,1,2
+23157000.0,7,marla,6,5,Bahria Town Phase 1,House,Islamabad,2023,1,1,1,2,0
+19322000.0,12,marla,3,3,PWT Colony,Farm House,Islamabad,2000,3,0,0,2,2
+10154000.0,3,marla,4,4,Sector B-17,Lower Portion,Islamabad,2024,3,2,2,2,0
+23259000.0,7,marla,5,5,G-11,Upper Portion,Islamabad,2004,2,0,0,1,2
+36275000.0,8,marla,7,7,DHA Phase 2,Lower Portion,Islamabad,2018,0,2,0,2,0
+18391000.0,8,marla,3,3,Bahria Town Phase 8,Upper Portion,Islamabad,2009,2,1,1,2,1
+14441000.0,5,marla,3,3,Bahria Town Phase 1,House,Islamabad,2024,0,0,0,1,1
+14969000.0,5,marla,4,4,Bahria Town Phase 1,House,Islamabad,2014,2,1,1,1,0
+25335000.0,8,marla,7,5,G-10,Flat,Islamabad,2019,0,0,1,1,0
+19882000.0,8,marla,6,6,CBR Town,House,Islamabad,2021,2,1,0,1,1
+27043000.0,12,marla,3,3,Naval Anchorage,House,Islamabad,2014,0,0,0,1,0
+12023000.0,7,marla,3,2,Sector B-17,Flat,Islamabad,2011,0,2,2,2,0
+35009000.0,7,marla,7,6,F-7,Penthouse,Islamabad,2004,0,1,0,1,1
+44334000.0,10,marla,7,6,F-8,House,Islamabad,2015,0,1,2,2,0
+37482000.0,7,marla,4,3,E-7,House,Islamabad,2004,0,2,2,1,2
+50586000.0,20,marla,5,5,I-10,House,Islamabad,2002,2,1,0,2,0
+25162000.0,10,marla,7,5,Gulberg Greens,Farm House,Islamabad,2000,3,2,1,2,2
+45489000.0,20,marla,6,5,Margalla Hills,House,Islamabad,2012,2,0,0,2,2
+35909000.0,14,marla,4,4,G-13,House,Islamabad,2015,2,2,0,1,0
+21767000.0,7,marla,7,7,G-13,Lower Portion,Islamabad,2024,1,2,1,2,0
+24245000.0,8,marla,7,5,G-10,House,Islamabad,2011,0,2,2,2,2
+4964000.0,1,marla,5,3,Bahria Town Phase 8,House,Islamabad,2009,1,1,0,1,0
+10210000.0,3,marla,5,5,G-13,Upper Portion,Islamabad,2010,1,0,1,1,1
+49468000.0,10,marla,3,3,F-8,House,Islamabad,2016,2,0,1,2,2
+32054000.0,8,marla,3,1,F-11,House,Islamabad,2013,3,2,1,1,2
+4691000.0,1,marla,4,4,Bahria Town Phase 7,Lower Portion,Islamabad,2021,1,1,1,2,0
+6744000.0,1,marla,6,5,G-10,Flat,Islamabad,2024,0,0,2,2,2
+15307000.0,5,marla,5,5,G-13,Lower Portion,Islamabad,2010,0,0,1,2,0
+15294000.0,5,marla,7,5,Gulberg Greens,Farm House,Islamabad,2020,2,1,0,2,0
+21094000.0,8,marla,2,1,G-13,Lower Portion,Islamabad,2000,0,1,1,2,0
+34050000.0,20,marla,4,2,Korang Town,House,Islamabad,2012,0,1,2,1,0
+35031000.0,14,marla,4,4,Bahria Town Phase 1,House,Islamabad,2010,2,0,0,2,0
+20644000.0,12,marla,6,6,Korang Town,House,Islamabad,2010,3,2,0,2,2
+24061000.0,8,marla,2,2,G-10,Upper Portion,Islamabad,2010,1,0,1,2,2
+13117000.0,5,marla,5,3,I-10,House,Islamabad,2017,3,0,0,2,0
+59595000.0,14,marla,7,5,DHA Phase 2,House,Islamabad,2015,1,0,0,1,0
+13595000.0,5,marla,2,1,Gulberg Greens,House,Islamabad,2012,3,1,2,2,0
+18255000.0,7,marla,5,4,Gulberg Greens,Upper Portion,Islamabad,2005,3,0,1,2,1
+18736000.0,7,marla,2,2,I-8,House,Islamabad,2024,0,0,2,2,2
+45283000.0,10,marla,6,6,DHA Phase 2,Penthouse,Islamabad,2012,3,2,2,2,2
+14797000.0,8,marla,5,3,Korang Town,House,Islamabad,2001,1,0,1,1,0
+17893000.0,5,marla,5,5,G-11,Flat,Islamabad,2021,3,0,2,1,2
+36375000.0,12,marla,2,2,I-8,House,Islamabad,2012,3,2,1,2,2
+12569000.0,3,marla,7,5,Bahria Town Phase 1,Farm House,Islamabad,2018,3,0,1,1,0
+27536000.0,12,marla,2,2,Bahria Town Phase 8,Upper Portion,Islamabad,2018,0,1,2,2,1
+32190000.0,10,marla,6,5,I-8,House,Islamabad,2001,1,1,1,1,2
+15397000.0,8,marla,5,4,PWD Colony,Lower Portion,Islamabad,2022,1,0,2,2,1
+13937000.0,8,marla,4,3,Korang Town,House,Islamabad,2008,3,2,2,1,0
+34046000.0,12,marla,4,3,G-9,House,Islamabad,2023,3,2,2,1,0
+35832000.0,14,marla,7,6,Bahria Town Phase 1,House,Islamabad,2024,2,0,2,1,0
+18978000.0,8,marla,6,4,I-10,Lower Portion,Islamabad,2000,1,0,0,1,0
+100862000.0,20,marla,7,7,F-8,House,Islamabad,2008,2,1,2,2,2
+6334000.0,3,marla,4,3,Rawat,House,Islamabad,2019,3,0,1,2,1
+22629000.0,7,marla,7,7,G-10,Flat,Islamabad,2009,0,1,0,1,2
+52190000.0,20,marla,7,7,Bani Gala,Penthouse,Islamabad,2021,1,1,2,2,2
+13495000.0,2,marla,7,7,F-7,Flat,Islamabad,2015,1,2,0,1,0
+8439000.0,1,marla,7,5,I-8,Upper Portion,Islamabad,2020,2,1,1,2,1
+22536000.0,8,marla,6,4,I-8,House,Islamabad,2012,0,0,2,2,2
+19016000.0,8,marla,7,7,Gulberg Greens,Upper Portion,Islamabad,2015,0,1,1,2,1
+7704000.0,1,marla,7,6,I-8,Lower Portion,Islamabad,2006,1,2,0,1,2
+47929000.0,10,marla,7,7,DHA Phase 1,Lower Portion,Islamabad,2020,3,1,1,2,1
+49401000.0,10,marla,6,6,DHA Phase 1,Flat,Islamabad,2010,1,2,2,2,2
+72440000.0,14,marla,7,5,E-7,Upper Portion,Islamabad,2005,2,0,1,1,2
+28725000.0,10,marla,3,1,I-8,Flat,Islamabad,2010,0,0,1,1,2
+30192000.0,12,marla,4,3,Naval Anchorage,House,Islamabad,2008,2,1,0,2,0
+26423000.0,10,marla,6,6,Naval Anchorage,Lower Portion,Islamabad,2015,1,2,0,2,2
+50006000.0,20,marla,3,3,I-10,House,Islamabad,2006,2,1,2,2,0
+15290000.0,7,marla,2,1,I-14,Flat,Islamabad,2010,1,1,2,1,0
+36572000.0,12,marla,3,1,Bahria Town Phase 1,House,Islamabad,2024,1,1,0,1,2
+32857000.0,8,marla,5,4,DHA Phase 2,Lower Portion,Islamabad,2000,0,2,0,2,0
+22963000.0,14,marla,3,3,Korang Town,House,Islamabad,2021,0,2,2,1,0
+16401000.0,8,marla,2,1,CBR Town,Farm House,Islamabad,2016,2,0,0,1,1
+25397000.0,10,marla,6,5,I-10,House,Islamabad,2013,1,1,1,2,0
+64616000.0,20,marla,5,5,G-10,Penthouse,Islamabad,2007,1,2,0,1,2
+30481000.0,5,marla,4,2,F-7,Upper Portion,Islamabad,2020,0,1,2,2,2
+8111000.0,2,marla,7,7,PWD Colony,House,Islamabad,2020,0,0,2,1,1
+30429000.0,10,marla,5,3,Bahria Town Phase 1,House,Islamabad,2004,1,2,2,1,1
+43801000.0,10,marla,4,2,DHA Phase 2,Lower Portion,Islamabad,2019,1,1,0,1,1
